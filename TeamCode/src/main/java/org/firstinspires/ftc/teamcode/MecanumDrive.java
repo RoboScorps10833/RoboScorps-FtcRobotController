@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.Mechanisms;
+package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
@@ -19,14 +19,14 @@ public class MecanumDrive extends OpMode {
         frontRightMotor = hardwareMap.get(DcMotor.class,"frontRightMotor");
         backLeftMotor = hardwareMap.get(DcMotor.class,"backLeftMotor");
         backRightMotor = hardwareMap.get(DcMotor.class,"backRightMotor");
-        flywheelMotor = hardwareMap.get(DcMotor.class,"smallFlywheelMotor");
+//        flywheelMotor = hardwareMap.get(DcMotor.class,"smallFlywheelMotor");
 
-        flywheelMotor.setPower(1);
+//        flywheelMotor.setPower(1);
 
     }
     public void moveDriveTrain() {
         double y = -gamepad1.left_stick_y;
-        double x = gamepad1.right_stick_x;
+        double x = gamepad1.left_stick_x;
         double rx = gamepad1.right_stick_x;
         // on line 23, if it's right or left
 
@@ -34,10 +34,10 @@ public class MecanumDrive extends OpMode {
         double frontLeftPower = y + x + rx;
         double backRightPower = y + x - rx;
         double backLeftPower = y - x + rx;
-        frontRightMotor.setDirection(DcMotor.Direction.FORWARD);
-        frontLeftMotor.setDirection(DcMotorSimple.Direction.FORWARD);
-        backRightMotor.setDirection(DcMotor.Direction.REVERSE);
+        frontRightMotor.setDirection(DcMotor.Direction.REVERSE);
         frontLeftMotor.setDirection(DcMotorSimple.Direction.REVERSE);
+        backRightMotor.setDirection(DcMotor.Direction.REVERSE);
+        frontLeftMotor.setDirection(DcMotorSimple.Direction.FORWARD);
         frontRightMotor.setPower(frontRightPower);
         frontLeftMotor.setPower(frontLeftPower);
         backRightMotor.setPower(backRightPower);
