@@ -40,4 +40,6 @@ dependencies {
     implementation project(':FtcRobotController')
     implementation "org.solverslib:core:0.3.3" // add SolversLib core
     implementation "org.solverslib:pedroPathing:0.3.3" // pedroPathing
+    implementation "dev.frozenmilk.dairy:Core:2.2.4"
+    implementation "dev.frozenmilk.mercurial:Mercurial:1.0.3"
 }

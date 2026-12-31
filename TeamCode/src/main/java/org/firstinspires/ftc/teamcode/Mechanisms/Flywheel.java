@@ -7,11 +7,11 @@ public class Flywheel implements Part {
 
 
     public Flywheel() {
-
+        // TODO: Make a Dairy Subsystem!
     }
 
     @Override
-    public void initalize() {
+    public void initalize(ProgrammingBoard external_board) {
 
     }
 }
